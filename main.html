@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Задача про хід коня</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="page">
+        <h1 class="page-title">Задача про коня</h1>
+
+        <section class="controls" aria-label="Панель керування">
+            <label class="controls-label" for="boardSize">Розмір дошки:</label>
+            <select id="boardSize" class="controls-select">
+                <option value="16">16 × 16</option>
+                <option value="32">32 × 32</option>
+            </select>
+            <button id="startButton" class="controls-button" type="button">
+                Побудувати маршрут
+            </button>
+        </section>
+
+        <p id="statusText" class="status-text">
+            Оберіть розмір дошки та натисніть кнопку.
+        </p>
+
+        <section class="board-section" aria-label="Шахівниця">
+            <div id="board" class="board"></div>
+        </section>
+    </main>
+
+    <script src="knightLogic.js"></script>
+</body>
+</html>
